@@ -1,0 +1,27 @@
+# SpecForge Paper
+# Brand colors from https://www.specforge.com.cn/
+# Paper and ink with an acid green selection. Chromatic text is darkened for paper.
+
+background = #f2f0e9
+foreground = #11120f
+cursor-color = #11120f
+cursor-text = #f2f0e9
+selection-background = #c7ff3d
+selection-foreground = #11120f
+
+palette = 0=#11120f
+palette = 1=#963e31
+palette = 2=#466018
+palette = 3=#805313
+palette = 4=#355681
+palette = 5=#644487
+palette = 6=#286456
+palette = 7=#68675f
+palette = 8=#6c6b64
+palette = 9=#aa4635
+palette = 10=#587718
+palette = 11=#8e5b16
+palette = 12=#406698
+palette = 13=#795797
+palette = 14=#307464
+palette = 15=#fbfaf6

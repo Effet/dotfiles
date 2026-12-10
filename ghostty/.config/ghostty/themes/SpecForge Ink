@@ -1,0 +1,27 @@
+# SpecForge Ink
+# Brand colors from https://www.specforge.com.cn/
+# Ink and paper with the brand acid green on the cursor and bright green.
+
+background = #11120f
+foreground = #f2f0e9
+cursor-color = #c7ff3d
+cursor-text = #11120f
+selection-background = #415327
+selection-foreground = #fbfaf6
+
+palette = 0=#262722
+palette = 1=#ed8472
+palette = 2=#a1cb56
+palette = 3=#e8b460
+palette = 4=#87a9e1
+palette = 5=#a87fe2
+palette = 6=#78c8b0
+palette = 7=#d5d2c8
+palette = 8=#92918a
+palette = 9=#ffa495
+palette = 10=#c7ff3d
+palette = 11=#f8cf83
+palette = 12=#a8c7ff
+palette = 13=#c8a5f0
+palette = 14=#9ef1d5
+palette = 15=#fbfaf6
