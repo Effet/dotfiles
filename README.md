@@ -6,6 +6,8 @@ A small collection of personal configuration files tailored for macOS. The setup
 - `zsh/.zshrc` — Enables the `pure` prompt, zsh completions, and integrations with `fzf`, `zoxide`, and `direnv`.
 - `ghostty/.config/ghostty/config` — Ghostty terminal profile with Apple System Colors Light, Iosevka Term/PingFang fonts, and split-window tweaks.
 - `macos/Library/KeyBindings/DefaultKeyBinding.dict` — Custom macOS text-editing shortcuts (copied to `~/Library/KeyBindings`).
+- `macos/apply-keyboard.sh` — Applies global macOS keyboard feel (`KeyRepeat`, `InitialKeyRepeat`, `ApplePressAndHoldEnabled`) and installs `DefaultKeyBinding.dict`.
+- `rex/apply-defaults.sh` — Optional backup script for `com.superlogical.rex` terminal/theme/Option-as-Alt preferences.
 - `fd/.fdignore` — Global ignore rules for `fd` (copied to `~/.fdignore`).
 - `sync.sh` — Zero-dependency copy sync (`diff` / `apply` / `pull`) between this repo and `$HOME`.
 
