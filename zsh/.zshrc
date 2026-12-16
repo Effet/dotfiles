@@ -1,6 +1,29 @@
+# Keep login environment in ~/.zprofile; ~/.zshrc is for interactive shell setup.
+
 # Prompt
 autoload -U promptinit; promptinit
 prompt pure
+
+# ----- Custom functions / aliases -----
+fcopy() {
+  local p="$1"
+  if [[ -z "$p" ]]; then
+    echo "Usage: fcopy /path/to/file" >&2
+    return 2
+  fi
+  if [[ ! -e "$p" ]]; then
+    echo "Not found: $p" >&2
+    return 1
+  fi
+
+  /usr/bin/osascript - "$p" <<'APPLESCRIPT'
+on run argv
+  set theFile to POSIX file (item 1 of argv)
+  tell application "Finder" to set the clipboard to theFile
+end run
+APPLESCRIPT
+}
+# -------------------------------------
 
 # Completion and widgets
 autoload -Uz compinit; compinit
@@ -30,6 +53,3 @@ source <(fzf --zsh)
 # Directory helpers
 eval "$(zoxide init zsh)"
 eval "$(direnv hook zsh)"
-
-# Toolchain shims
-export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
