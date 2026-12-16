@@ -29,6 +29,7 @@ APPLESCRIPT
 autoload -Uz compinit; compinit
 autoload -U select-word-style
 select-word-style bash
+bindkey -e
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source /opt/homebrew/share/zsh-history-substring-search/zsh-history-substring-search.zsh
