@@ -10,13 +10,16 @@ defaults write -g KeyRepeat -int 2
 defaults write -g InitialKeyRepeat -int 15
 defaults write -g ApplePressAndHoldEnabled -bool false
 
+# Trackpad tracking speed (fastest)
+defaults write -g com.apple.trackpad.scaling -float 3
+
 # Install DefaultKeyBinding.dict as a real file (Cocoa ignores symlinks here)
 mkdir -p "$(dirname "$KEYBINDINGS_DST")"
 if [[ -L "$KEYBINDINGS_DST" ]]; then
   rm -f "$KEYBINDINGS_DST"
 fi
 cp -p "$KEYBINDINGS_SRC" "$KEYBINDINGS_DST"
-echo "Applied keyboard defaults and $KEYBINDINGS_DST"
+echo "Applied keyboard/trackpad defaults and $KEYBINDINGS_DST"
 
 # Manual System Settings items (hardware/UID specific; configure once in UI):
 # - System Settings -> Keyboard -> Keyboard Shortcuts -> Modifier Keys: Caps Lock -> Control
