@@ -54,3 +54,6 @@ source <(fzf --zsh)
 # Directory helpers
 eval "$(zoxide init zsh)"
 eval "$(direnv hook zsh)"
+
+# Machine-local overrides (untracked)
+[[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"

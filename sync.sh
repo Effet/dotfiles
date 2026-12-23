@@ -6,6 +6,8 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MAPPINGS=(
   "zsh/.zshrc:.zshrc"
   "ghostty/.config/ghostty/config:.config/ghostty/config"
+  "ghostty/.config/ghostty/themes/SpecForge Ink:.config/ghostty/themes/SpecForge Ink"
+  "ghostty/.config/ghostty/themes/SpecForge Paper:.config/ghostty/themes/SpecForge Paper"
   "fd/.fdignore:.fdignore"
   "macos/Library/KeyBindings/DefaultKeyBinding.dict:Library/KeyBindings/DefaultKeyBinding.dict"
 )
